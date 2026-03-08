@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gourmet Haven - Exquisite Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Experience exquisite dining at The Gourmet Haven. Fresh ingredients, a cozy ambiance, and unforgettable flavors await.">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <h1 class="logo"><a href="#hero">The Gourmet Haven</a></h1>
+            <ul class="nav-links">
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reservations">Reservations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <p class="hero-subheading">Welcome to</p>
+                <h2 class="hero-title">The Gourmet Haven</h2>
+                <p class="hero-tagline">Where Every Dish Tells a Story</p>
+                <a href="#reservations" class="btn btn-primary">Make a Reservation</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="about-content">
+                    <h3 class="section-title">Our Story, Our Passion</h3>
+                    <p>Nestled in the heart of the city, The Gourmet Haven began with a simple dream: to create a culinary sanctuary where exceptional food meets warm hospitality. Our chefs craft exquisite dishes using only the freshest, locally sourced ingredients, transforming each meal into an unforgettable experience.</p>
+                    <p>From the moment you step through our doors, you'll be enveloped in an atmosphere of refined elegance and comfort. Join us for a journey of flavors that will delight your senses and create lasting memories.</p>
+                    <a href="#menu" class="btn btn-secondary">Explore Our Menu</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Elegant restaurant interior">
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section section-padding bg-light">
+            <div class="container">
+                <h3 class="section-title">Menu Highlights</h3>
+                <p class="section-subtitle">A Glimpse into Our Culinary Masterpieces</p>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=2080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Delicious salad dish">
+                        <h4>Seasonal Garden Salad</h4>
+                        <p>Fresh greens, heirloom tomatoes, cucumber, feta, candied pecans, and a light vinaigrette.</p>
+                        <span class="price">$14</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1981&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Gourmet pasta dish">
+                        <h4>Truffle Mushroom Pasta</h4>
+                        <p>Hand-rolled tagliatelle, wild mushrooms, black truffle shavings, and parmesan cream sauce.</p>
+                        <span class="price">$28</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1600891963901-b3b0d2d3a0e6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Perfectly cooked steak">
+                        <h4>Pan-Seared Filet Mignon</h4>
+                        <p>Grass-fed beef filet, garlic mashed potatoes, asparagus, and a red wine reduction.</p>
+                        <span class="price">$42</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?q=80&w=1980&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Delicious dessert">
+                        <h4>Molten Chocolate Lava Cake</h4>
+                        <p>Rich chocolate cake with a warm gooey center, served with vanilla bean ice cream.</p>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#" class="btn btn-primary">View Full Menu (Coming Soon)</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservations" class="reservations-section section-padding">
+            <div class="container">
+                <h3 class="section-title">Make a Reservation</h3>
+                <p class="section-subtitle">Secure Your Table for an Unforgettable Dining Experience</p>
+                <form class="reservation-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required aria-label="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required aria-label="Email Address">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" aria-label="Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <input type="number" id="guests" name="guests" min="1" max="10" value="2" required aria-label="Number of Guests">
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required aria-label="Reservation Date">
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Time</label>
+                        <input type="time" id="time" name="time" required aria-label="Reservation Time">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="notes">Special Requests (Optional)</label>
+                        <textarea id="notes" name="notes" rows="3" aria-label="Special Requests"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+                    <p id="reservation-message" class="reservation-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about-us-footer">
+                    <h4>The Gourmet Haven</h4>
+                    <p>Experience culinary excellence in a refined setting. We look forward to serving you.</p>
+                </div>
+                <div class="footer-section contact-info">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Culinary Lane, Foodie City, FC 45678</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@gourmethaven.com</p>
+                </div>
+                <div class="footer-section hours">
+                    <h4>Hours of Operation</h4>
+                    <p>Tuesday - Sunday: 5:00 PM - 10:00 PM</p>
+                    <p>Monday: Closed</p>
+                </div>
+                <div class="footer-section social-media">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 The Gourmet Haven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
